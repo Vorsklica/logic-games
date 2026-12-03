@@ -9,5 +9,6 @@
     "id": "0N-game_name",
     "set": 10
   },
-  "status": "pending"
+  "status": "error",
+  "error": "Image \"postimage/image_name.jpg\" not found.\nPath: D:\\Projects\\logic-games\\bot\\outbox\\postimage\\image_name.jpg"
 }
